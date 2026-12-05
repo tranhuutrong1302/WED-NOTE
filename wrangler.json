@@ -1,0 +1,33 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "lan-chi-note",
+	"main": "app/server/index.js",
+	"base_dir": "app/server",
+	"compatibility_date": "2026-05-15",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"workers_dev": true,
+	"preview_urls": false,
+	"no_bundle": true,
+	"find_additional_modules": true,
+	"rules": [
+		{
+			"type": "ESModule",
+			"globs": [
+				"**/*.js",
+				"**/*.mjs"
+			]
+		}
+	],
+	"assets": {
+		"directory": "app/client"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "lan-chi-notes",
+			"database_id": "98cf42cf-a8f1-4713-82c6-d898baaab9c0"
+		}
+	]
+}
